@@ -1,0 +1,35 @@
+<% -include ('./base/header.ejs')%>
+
+    <div class="alert">
+        <h2>ADD new record of student</h2>
+
+    </div>
+
+
+    <div class="container W-50 shadow-lg p-3 mb-5 bg-body-tertiary rounded" style="width: fit-content ;" >
+
+        <form action="/update_record/<%=record._id%>" method="POST">
+            <div class="mb-3">
+                <label class="form-label">Enter your name</label>
+                <input type="text" name="name" class="form-control" value="<%= record.name %>">
+            </div>
+            <br><br>
+            <div class="mb-3">
+                <label class="form-label">Enter your email</label>
+                <input type="email" name="email" class="form-control" value="<%= record.email %>">
+            </div>
+            <br><br>
+            <div class="mb-3">
+                <label class="form-label">Enter your city name</label>
+                <input type="text" name="city" class="form-control" value="<%= record.city %>">
+            </div>
+            <br><br>
+            <div class="mb-3">
+                <label class="form-label">Enter your contact number</label>
+                <input type="text" name="contact" class="form-control" value="<%= record.contact %>">
+            </div>
+            <br><br>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+    <% -include ('./base/footer.ejs')%>

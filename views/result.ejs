@@ -1,0 +1,14 @@
+<% -include ('./base/header.ejs')%>
+
+<% if(student.length>0){%>
+    <ul>
+        <%students.forEach(student =>{%>
+            <li><%=student.name%> - <%=student.email %></li>
+            <%})%>
+    </ul>
+    <%}else{%>
+        <p>No macthing found</p>
+        <% }%>
+<a href="/">Back to Search </a>
+}
+<% -include ('./base/footer.ejs')%>
